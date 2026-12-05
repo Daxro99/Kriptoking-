@@ -1,5 +1,23 @@
 [
   {
+    "title": "FinCEN delays U.S. transfer ban on crypto exchange MEXC over money laundering concerns",
+    "date": "Sat, 05 Dec 2026 14:28:51 +0000",
+    "summary": "The Treasury alleges MEXC facilitated at least $16 billion in illicit transactions over five years.",
+    "source": "https://www.coindesk.com/business/2026/12/05/fincen-delays-u-s-transfer-ban-on-crypto-exchange-mexc-over-money-laundering-concerns"
+  },
+  {
+    "title": "Stablecoin demand lowers U.S. Treasury yields and lifts the dollar: BIS paper",
+    "date": "Sat, 05 Dec 2026 13:00:00 +0000",
+    "summary": "The dollar gained about 0.3% against a broad basket of currencies, reflecting a pattern consistent with foreign demand for U.S. assets.",
+    "source": "https://www.coindesk.com/business/2026/12/03/stablecoin-demand-lowers-u-s-treasury-yields-and-lifts-the-dollar-bis-paper"
+  },
+  {
+    "title": "Lottura unveils blockchain-based transparent global lottery powered by crypto",
+    "date": "Sat, 05 Dec 2026 09:00:00 +0000",
+    "summary": "The Dubai-based Web3 lottery uses smart contracts and Chainlink's Verifiable Random Function (VRF).",
+    "source": "https://www.coindesk.com/business/2026/12/05/lottura-unveils-blockchain-based-transparent-global-lottery-powered-by-crypto"
+  },
+  {
     "title": "Bitcoin falls below $42,000, leaving leveraged traders and bitcoin-backed borrowers exposed",
     "date": "Sat, 05 Dec 2026 02:11:09 +0000",
     "summary": "The Fear & Greed index hit an 8 — extreme fear — as vague cryptography scares and dropping tech stocks pulled down crypto prices.",
@@ -10,23 +28,5 @@
     "date": "Sat, 05 Dec 2026 01:33:03 +0000",
     "summary": "The crypto asset manager says its institutional borrowers have all been responsive so far.",
     "source": "https://www.coindesk.com/business/2026/12/04/margin-calls-are-going-out-across-the-industry-as-bitcoin-nosedives-maple-finance-says"
-  },
-  {
-    "title": "Custody firm Anchorage says it was never Trump Media's bitcoin custodian, despite SEC filings",
-    "date": "Fri, 04 Dec 2026 23:59:34 +0000",
-    "summary": "Trump Media twice announced that Anchorage would safeguard its bitcoin. The crypto bank says it never provided custody services to the company.",
-    "source": "https://www.coindesk.com/markets/2026/12/04/custody-firm-anchorage-says-it-was-never-trump-media-s-bitcoin-custodian-despite-sec-filings"
-  },
-  {
-    "title": "Trump Media reportedly hit by margin call on bitcoin-backed $200 million loan",
-    "date": "Fri, 04 Dec 2026 23:51:40 +0000",
-    "summary": "Trump Media borrowed $200 million from Blockchain.com earlier this week, but bitcoin's steep plunge since triggered a $25 million margin call on Friday evening, Reuters reported.",
-    "source": "https://www.coindesk.com/markets/2026/12/04/trump-media-hit-reportedly-hit-by-margin-call-on-bitcoin-backed-usd200-million-loan"
-  },
-  {
-    "title": "Kraken parent Payward clears key hurdle to become U.S. crypto trust bank",
-    "date": "Fri, 04 Dec 2026 23:08:22 +0000",
-    "summary": "The proposed trust bank would offer federally regulated crypto custody to institutions and individuals.",
-    "source": "https://www.coindesk.com/policy/2026/12/04/kraken-parent-payward-clears-key-hurdle-to-become-u-s-crypto-trust-bank"
   }
 ]
