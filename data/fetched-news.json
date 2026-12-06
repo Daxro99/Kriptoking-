@@ -1,6 +1,18 @@
 [
   {
-    "title": "Bitcoin rebounds to $44,600 as OpenAI, Anthropic downplay encryption threat",
+    "title": "Unpacking the way AI threats to cryptography were disclosed: State of Crypto ",
+    "date": "Sun, 06 Dec 2026 19:30:00 +0000",
+    "summary": "For a few hours — twice — the sky was falling on encryption. Turns out digital armageddon may not be immediate, but it's still likely imminent. How should that have been communicated?",
+    "source": "https://www.coindesk.com/policy/2026/12/06/unpacking-the-way-ai-threats-to-cryptography-were-disclosed-state-of-crypto"
+  },
+  {
+    "title": "Peak fear: Bitcoin VIX surged way past its peak during the FTX collapse ",
+    "date": "Sun, 06 Dec 2026 16:31:23 +0000",
+    "summary": "Bitcoin’s fear gauge, BVIV, hit an all-time high as quantum-security fears spark a panic selloff and forced selling deepens the crash.",
+    "source": "https://www.coindesk.com/markets/2026/12/06/peak-fear-bitcoin-vix-surged-way-past-its-peak-during-the-ftx-collapse-this-week"
+  },
+  {
+    "title": "Bitcoin rebounds as OpenAI, Anthropic downplay encryption threat",
     "date": "Sat, 05 Dec 2026 17:56:00 +0000",
     "summary": "OpenAI researcher Dan Roberts and Chief Research Officer Mark Chen confirmed that underlying mathematical weaknesses in internet encryption are not new.",
     "source": "https://www.coindesk.com/markets/2026/12/05/bitcoin-rebounds-to-usd44-600-as-openai-anthropic-downplay-encryption-threat"
@@ -16,17 +28,5 @@
     "date": "Sat, 05 Dec 2026 14:28:51 +0000",
     "summary": "The Treasury alleges MEXC facilitated at least $16 billion in illicit transactions over five years.",
     "source": "https://www.coindesk.com/business/2026/12/05/fincen-delays-u-s-transfer-ban-on-crypto-exchange-mexc-over-money-laundering-concerns"
-  },
-  {
-    "title": "Stablecoin demand lowers U.S. Treasury yields and lifts the dollar: BIS paper",
-    "date": "Sat, 05 Dec 2026 13:00:00 +0000",
-    "summary": "The dollar gained about 0.3% against a broad basket of currencies, reflecting a pattern consistent with foreign demand for U.S. assets.",
-    "source": "https://www.coindesk.com/business/2026/12/03/stablecoin-demand-lowers-u-s-treasury-yields-and-lifts-the-dollar-bis-paper"
-  },
-  {
-    "title": "Lottura unveils blockchain-based transparent global lottery powered by crypto",
-    "date": "Sat, 05 Dec 2026 09:00:00 +0000",
-    "summary": "The Dubai-based Web3 lottery uses smart contracts and Chainlink's Verifiable Random Function (VRF).",
-    "source": "https://www.coindesk.com/business/2026/12/05/lottura-unveils-blockchain-based-transparent-global-lottery-powered-by-crypto"
   }
 ]
