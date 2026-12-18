@@ -1,5 +1,23 @@
 [
   {
+    "title": "Live updates: Bitcoin slips to $44,000 as tech stocks hold most of Thursday’s gains",
+    "date": "Fri, 18 Dec 2026 10:37:46 +0000",
+    "summary": "Micron falls 5% despite beating earnings expectations, while Nvidia retains most of its 11% rally and the dollar index remains near 106.",
+    "source": "https://www.coindesk.com/tech/2026/12/18/live-updates-bitcoin-slips-to-usd44-000-as-tech-stocks-hold-most-of-thursday-s-gains"
+  },
+  {
+    "title": "Bank of Japan lifts rates to 31-year high as global tightening picks up. Bitcoin barely budges.",
+    "date": "Fri, 18 Dec 2026 07:52:10 +0000",
+    "summary": "Bitcoin held steady while the Japanese yen strengthened after the rate hike. Observers called the global tightening cycle a serious headwind for cryptocurrencies and other assets.",
+    "source": "https://www.coindesk.com/markets/2026/12/18/bank-of-japan-lift-rates-to-31-year-high-as-global-tightening-continues-bitcoin-barely-budges"
+  },
+  {
+    "title": "Bitcoin developers pitch 'Waystone' to guard against quantum computers",
+    "date": "Fri, 18 Dec 2026 05:30:56 +0000",
+    "summary": "The draft pairs a stronger elliptic curve with an optional hash-based backup designed to keep future quantum attacks from breaking signatures.",
+    "source": "https://www.coindesk.com/tech/2026/12/18/bitcoin-developers-pitch-waystone-to-guard-against-quantum-computers"
+  },
+  {
     "title": "Cash App builder Block to pay $1 billion to settle Bank Secrecy Act violations",
     "date": "Thu, 17 Dec 2026 21:47:02 +0000",
     "summary": "Block didn’t maintain an effective anti-money laundering program, the DOJ said.",
@@ -10,23 +28,5 @@
     "date": "Thu, 17 Dec 2026 20:44:33 +0000",
     "summary": "The Swiss banking giant's asset management arm is targeting stablecoin issuers ahead of the GENIUS Act taking effect in January.",
     "source": "https://www.coindesk.com/business/2026/12/17/ubs-joins-stablecoin-reserve-race-with-new-fund-plans-tokenized-shares-for-2027"
-  },
-  {
-    "title": "Coinbase’s Base enlists Aave, Uniswap and 31 others to prepare for quantum threats",
-    "date": "Thu, 17 Dec 2026 18:00:00 +0000",
-    "summary": "The Ethereum layer-2 network is targeting the first quarter of 2027 for accounts that can use quantum-resistant signatures.",
-    "source": "https://www.coindesk.com/tech/2026/12/17/coinbase-s-base-enlists-aave-uniswap-and-31-others-to-prepare-for-quantum-threats"
-  },
-  {
-    "title": "Crypto for Advisors: Payments, trust and AI: the year in digital assets",
-    "date": "Thu, 17 Dec 2026 16:11:38 +0000",
-    "summary": "",
-    "source": "https://www.coindesk.com/coindesk-indices/2026/12/17/crypto-for-advisors-payments-trust-and-ai-the-year-in-digital-assets"
-  },
-  {
-    "title": "EU cuts off Kyrgyzstan’s entire crypto sector in latest Russia sanctions package",
-    "date": "Thu, 17 Dec 2026 16:09:17 +0000",
-    "summary": "Crypto exchange KuCoin rejected the allegations that it had undermined EU sanctions and reiterated its intention to challenge the decision.",
-    "source": "https://www.coindesk.com/policy/2026/12/17/eu-cuts-off-kyrgyzstan-s-entire-crypto-sector-in-latest-russia-sanctions-package"
   }
 ]
