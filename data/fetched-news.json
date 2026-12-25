@@ -1,32 +1,32 @@
 [
   {
+    "title": "Inside Venice, bitcoin pioneer Erik Voorhees’ $1 billion private AI company",
+    "date": "Fri, 25 Dec 2026 17:00:00 +0000",
+    "summary": "Venice says it has passed 6 million registered users and is buying its own chips to run more AI models itself. Today, who can see a user’s request depends on which model they choose.",
+    "source": "https://www.coindesk.com/business/2026/12/25/inside-venice-bitcoin-pioneer-erik-voorhees-usd1-billion-private-ai-company"
+  },
+  {
+    "title": "It’s time to update the store-of-value definition in the age of AI and hacking",
+    "date": "Fri, 25 Dec 2026 15:00:00 +0000",
+    "summary": "Value no longer means just protecting private and public wealth and well-being from inflation, but also preserving privacy and ensuring security from cyber risks.",
+    "source": "https://www.coindesk.com/opinion/2026/12/25/it-s-time-to-update-the-store-of-value-definition-in-the-age-of-ai-and-hacking"
+  },
+  {
+    "title": "Coinbase exploited for more than $80 million through deposit-processing bug",
+    "date": "Fri, 25 Dec 2026 14:24:30 +0000",
+    "summary": "An attacker found a bug at the crypto exchange, and helped themselves to USDC and cbBTC. Customer funds were unaffected, the company said.",
+    "source": "https://www.coindesk.com/business/2026/12/25/coinbase-exploited-for-usd80-million"
+  },
+  {
+    "title": "The SEC is breaking down the barriers between Wall Street and crypto",
+    "date": "Fri, 25 Dec 2026 13:00:00 +0000",
+    "summary": "Three regulatory developments this month could make it easier for investors to trade, hold and move assets between traditional and blockchain-based markets.",
+    "source": "https://www.coindesk.com/tokenization/2026/12/25/the-sec-is-breaking-down-the-barriers-between-wall-street-and-crypto"
+  },
+  {
     "title": "Sanctioned Russian banking giant Sberbank rolls out bitcoin trading to all clients",
     "date": "Fri, 25 Dec 2026 12:30:00 +0000",
     "summary": "Customers can buy bitcoin and ether with rubles through Sberbank’s Android app and website, with transfers to outside wallets planned for early 2027.",
     "source": "https://www.coindesk.com/markets/2026/12/25/sanctioned-russian-banking-giant-sberbank-rolls-out-bitcoin-trading-to-all-clients"
-  },
-  {
-    "title": "Ripple brings forward XRP’s quantum security upgrade with March 2027 vote target",
-    "date": "Fri, 25 Dec 2026 11:30:00 +0000",
-    "summary": "Ripple expects quantum-resistant signatures to be ready for a validator vote by March 2027, with a full transition targeted for later that year.",
-    "source": "https://www.coindesk.com/tech/2026/12/24/ripple-brings-forward-xrp-s-quantum-security-upgrade-with-march-2027-vote-target"
-  },
-  {
-    "title": "Cardano asks ADA voters to update its constitution ahead of a major upgrade",
-    "date": "Fri, 25 Dec 2026 09:37:58 +0000",
-    "summary": "A proposed amendment would bring 15 new network settings under Cardano’s governance rules as developers prepare an upgrade aimed at increasing transaction capacity.",
-    "source": "https://www.coindesk.com/policy/2026/12/24/cardano-asks-ada-voters-to-update-its-constitution-ahead-of-a-major-upgrade"
-  },
-  {
-    "title": "China moves to ban building, selling and even storing bitcoin mining machines",
-    "date": "Fri, 25 Dec 2026 06:45:19 +0000",
-    "summary": "Draft rules would classify manufacturing, storing and repairing mining machines as mining itself, raising questions for Chinese suppliers whose customers span the globe.",
-    "source": "https://www.coindesk.com/tech/2026/12/25/china-moves-to-ban-building-selling-and-even-storing-bitcoin-mining-machines"
-  },
-  {
-    "title": "Bitcoin jumps above $50,000 in Christmas trading as risk aversion eases",
-    "date": "Fri, 25 Dec 2026 06:12:21 +0000",
-    "summary": "Bitcoin rose almost 5% over 24 hours to reach its highest level in two weeks after President Trump ruled out attacks on Iran in the immediate future.",
-    "source": "https://www.coindesk.com/markets/2026/12/25/bitcoin-climbs-toward-usd50-000-as-oil-slides-and-tech-stocks-bounce"
   }
 ]
