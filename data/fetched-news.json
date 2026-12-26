@@ -1,5 +1,11 @@
 [
   {
+    "title": "AI models built to catch bitcoin criminals look far better on paper than they are",
+    "date": "Sat, 26 Dec 2026 12:30:00 +0000",
+    "summary": "A University of Amsterdam study found that a widely used training dataset lets models peek at the future. The top model's score fell from 0.846 to 0.291 once the leak was closed, low enough that a far simpler model beats it.",
+    "source": "https://www.coindesk.com/tech/2026/12/23/ai-models-built-to-catch-bitcoin-criminals-look-far-better-on-paper-than-they-are"
+  },
+  {
     "title": "Japan’s biggest power company sold its bitcoin miner business. An onsen may give it a second life.",
     "date": "Sat, 26 Dec 2026 02:00:00 +0000",
     "summary": "Tokyo Electric Power's grid arm quietly handed Agile Energy X to a company owned by the subsidiary's president. Its next mine is meant to run on natural gas that bubbles up at Toyotomi Onsen, a hot-spring resort in northern Hokkaido.",
@@ -22,11 +28,5 @@
     "date": "Fri, 25 Dec 2026 14:24:30 +0000",
     "summary": "An attacker found a bug at the crypto exchange, and helped themselves to USDC and cbBTC. Customer funds were unaffected, the company said.",
     "source": "https://www.coindesk.com/business/2026/12/25/coinbase-exploited-for-usd80-million"
-  },
-  {
-    "title": "The SEC is breaking down the barriers between Wall Street and crypto",
-    "date": "Fri, 25 Dec 2026 13:00:00 +0000",
-    "summary": "Three regulatory developments this month could make it easier for investors to trade, hold and move assets between traditional and blockchain-based markets.",
-    "source": "https://www.coindesk.com/tokenization/2026/12/25/the-sec-is-breaking-down-the-barriers-between-wall-street-and-crypto"
   }
 ]
