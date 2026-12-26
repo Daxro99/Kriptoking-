@@ -1,5 +1,11 @@
 [
   {
+    "title": "Bitcoin’s 'Santa rally' reputation is mostly a myth, an 11-year review finds",
+    "date": "Sat, 26 Dec 2026 17:30:00 +0000",
+    "summary": "Bitcoin crossed $50,000 on Christmas Day, but its median holiday return since 2015 was just 0.2%. Kaiko data show this week’s rebound came with heavier trading and fewer orders near the market price.",
+    "source": "https://www.coindesk.com/markets/2026/12/26/bitcoin-s-santa-rally-reputation-is-mostly-a-myth-an-11-year-review-finds"
+  },
+  {
     "title": "AI models built to catch bitcoin criminals look far better on paper than they are",
     "date": "Sat, 26 Dec 2026 12:30:00 +0000",
     "summary": "A University of Amsterdam study found that a widely used training dataset lets models peek at the future. The top model's score fell from 0.846 to 0.291 once the leak was closed, low enough that a far simpler model beats it.",
@@ -22,11 +28,5 @@
     "date": "Fri, 25 Dec 2026 15:00:00 +0000",
     "summary": "Value no longer means just protecting private and public wealth and well-being from inflation, but also preserving privacy and ensuring security from cyber risks.",
     "source": "https://www.coindesk.com/opinion/2026/12/25/it-s-time-to-update-the-store-of-value-definition-in-the-age-of-ai-and-hacking"
-  },
-  {
-    "title": "Coinbase exploited for more than $80 million through deposit-processing bug",
-    "date": "Fri, 25 Dec 2026 14:24:30 +0000",
-    "summary": "An attacker found a bug at the crypto exchange, and helped themselves to USDC and cbBTC. Customer funds were unaffected, the company said.",
-    "source": "https://www.coindesk.com/business/2026/12/25/coinbase-exploited-for-usd80-million"
   }
 ]
