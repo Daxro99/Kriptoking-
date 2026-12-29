@@ -1,5 +1,17 @@
 [
   {
+    "title": "Judge blocks U.S. approval of single-stock bets on Kalshi, Coinbase and Bitnomial",
+    "date": "Tue, 29 Dec 2026 19:11:41 +0000",
+    "summary": "A Wall Street group whose members include Cboe and Citadel Securities won a preliminary injunction after Kalshi recorded $10.75 billion in trading volume in November.",
+    "source": "https://www.coindesk.com/policy/2026/12/29/judge-blocks-u-s-approval-of-single-stock-bets-on-kalshi-coinbase-and-bitnomial"
+  },
+  {
+    "title": "Zcash unveils 'Hinoki' upgrade to further protect private payments from quantum computers",
+    "date": "Tue, 29 Dec 2026 15:36:05 +0000",
+    "summary": "Developers are targeting January to bring the system to Ironwood, which holds about 4 million ZEC. They say it would also help wallets prepare private payments faster.",
+    "source": "https://www.coindesk.com/tech/2026/12/29/zcash-unveils-hinoki-upgrade-to-further-protect-private-payments-from-quantum-computers"
+  },
+  {
     "title": "Kazakhstan starts adding locally mined bitcoin to state crypto reserve",
     "date": "Tue, 29 Dec 2026 12:58:52 +0000",
     "summary": "The Central Asian mining hub offers participating operators long-term electricity contracts in exchange for a share of their coins after power costs.",
@@ -16,17 +28,5 @@
     "date": "Tue, 29 Dec 2026 07:05:23 +0000",
     "summary": "What looked like an isolated mishap after a ChatGPT query in April turned out to be part of a yearlong network of fake download sites now going after login credentials for Claude Code and Cursor.",
     "source": "https://www.coindesk.com/tech/2026/12/29/crypto-mining-campaign-that-fooled-chatgpt-now-targets-claude-code-and-cursor-logins"
-  },
-  {
-    "title": "U.S. 10-year yield could log its first year-end above 5% since 2001",
-    "date": "Tue, 29 Dec 2026 06:55:28 +0000",
-    "summary": "The 10-year yield appears on track to end the year above 5%, the first such instance since 2001.",
-    "source": "https://www.coindesk.com/markets/2026/12/29/u-s-10-year-yield-is-on-track-to-end-the-year-above-5-for-the-first-time-since-2001"
-  },
-  {
-    "title": "Zcash jumps 5% as bitcoin, ether and SOL climb with Asian chip stocks",
-    "date": "Tue, 29 Dec 2026 05:10:02 +0000",
-    "summary": "Zcash's ZEC led a crypto rebound as Asian stocks rallied and investors looked past U.S. chip-export curbs and Monday's U.S. strike on Cuba. Bitcoin rose 1% to just under $49,200, while XRP slid more than 2%.",
-    "source": "https://www.coindesk.com/markets/2026/12/29/zcash-jumps-5-as-bitcoin-ether-and-sol-climb-with-asian-chip-stocks"
   }
 ]
