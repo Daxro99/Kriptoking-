@@ -1,5 +1,23 @@
 [
   {
+    "title": "'NYE day massacre': Bond market melts down, hitting bitcoin, as Trump approves copper tariffs, mulls Iran strikes",
+    "date": "Thu, 31 Dec 2026 16:02:46 +0000",
+    "summary": "The president approved a 15% tariff on copper imports, and is also reportedly considering major military strikes against Iran.",
+    "source": "https://www.coindesk.com/markets/2026/12/31/nye-day-massacre-bond-market-melts-down-hitting-bitcoin-as-trump-approves-copper-tariffs-mulls-iran-strikes"
+  },
+  {
+    "title": "Crypto for Advisors: Crypto is about to get boring, and that's a good thing",
+    "date": "Thu, 31 Dec 2026 16:02:11 +0000",
+    "summary": "",
+    "source": "https://www.coindesk.com/coindesk-indices/2026/12/31/crypto-for-advisors-crypto-is-about-to-get-boring-and-that-s-a-good-thing"
+  },
+  {
+    "title": "Crypto's center of gravity moves to New York",
+    "date": "Thu, 31 Dec 2026 15:00:00 +0000",
+    "summary": "As retail demand wanes and Wall Street embraces tokenization, crypto firms are moving closer to their next crop of customers: financial institutions.",
+    "source": "https://www.coindesk.com/tokenization/2026/12/30/crypto-s-center-of-gravity-moves-to-new-york"
+  },
+  {
     "title": "U.S. agencies, led by NSA, call for urgent post-quantum upgrade as older encryption faces faster phase-out",
     "date": "Thu, 31 Dec 2026 07:29:15 +0000",
     "summary": "Federal cyber officials flagged older encryption tools for immediate updates, including pairing-based cryptography, a method widely used across major blockchains, while cutting phase-out deadlines by years.",
@@ -10,23 +28,5 @@
     "date": "Thu, 31 Dec 2026 04:39:51 +0000",
     "summary": "Zcash and DASH lead the gains, even as hawkish Fed minutes lift the dollar.",
     "source": "https://www.coindesk.com/markets/2026/12/31/bitcoin-jumps-above-usd51-000-and-zec-and-dash-steal-the-show"
-  },
-  {
-    "title": "'Rough consensus' in sight as Bitcoin developers update initial Waystone quantum upgrade proposal",
-    "date": "Wed, 30 Dec 2026 21:43:03 +0000",
-    "summary": "Bitcoin core developers added standalone secp256k1 to their proposed Waystone upgrade, making it essentially equivalent to the Hashtone proposal.",
-    "source": "https://www.coindesk.com/markets/2026/12/30/rough-consensus-in-sight-as-bitcoin-developers-update-initial-waystone-quantum-upgrade-proposal"
-  },
-  {
-    "title": "FOMC minutes show Fed going full hawk; Nasdaq sinks to session low",
-    "date": "Wed, 30 Dec 2026 19:32:04 +0000",
-    "summary": "\"Almost all\" participants said further rate hikes would be appropriate, according to the minutes of the Federal Open Market Committee's early December policy meeting.",
-    "source": "https://www.coindesk.com/markets/2026/12/30/fomc-minutes-show-fed-going-full-hawk-nasdaq-sinks-to-session-low"
-  },
-  {
-    "title": "New York says new stablecoin regime meets GENIUS Act standards",
-    "date": "Wed, 30 Dec 2026 16:47:55 +0000",
-    "summary": "The state is seeking to certify its stablecoin issuer guidance as compliant with the federal law that's going into effect in 19 days.",
-    "source": "https://www.coindesk.com/policy/2026/12/30/new-york-says-new-stablecoin-regime-meets-genius-act-standards"
   }
 ]
